@@ -63,4 +63,4 @@ In ProfileMap, Settings → Agents lists every connected agent and what it did. 
 
 ## Licence
 
-The files in this repository are under the MIT licence (see LICENSE). Using the ProfileMap service follows its terms of service.
+The files in this repository are under the Apache License 2.0 (see LICENSE and NOTICE), copyright MadmanStudio. The licence does not grant permission to use the ProfileMap name or logo. Using the ProfileMap service follows its terms of service.
