@@ -1,6 +1,6 @@
 ---
-description: Turn a finished study's results into concrete changes to the listing.
-argument-hint: [study]
+description: "Turn a finished study's results into concrete changes to the listing."
+argument-hint: "[study]"
 ---
 
 Read the results of ProfileMap study (ask which one; list_research view completed) with get_research_results and list_buyer_responses (decision hold and no_buy first).

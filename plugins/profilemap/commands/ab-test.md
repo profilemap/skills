@@ -1,6 +1,6 @@
 ---
-description: Ask the same synthetic buyers to choose between two versions of a product.
-argument-hint: [product] [product_b] [question] [market] [buyers]
+description: "Ask the same synthetic buyers to choose between two versions of a product."
+argument-hint: "[product] [product_b] [question] [market] [buyers]"
 ---
 
 Run a ProfileMap A/B buyer research.

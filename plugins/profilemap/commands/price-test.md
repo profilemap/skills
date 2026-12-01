@@ -1,6 +1,6 @@
 ---
-description: Ask synthetic buyers how they react to a product at a price.
-argument-hint: [product] [price] [question] [market] [buyers]
+description: "Ask synthetic buyers how they react to a product at a price."
+argument-hint: "[product] [price] [question] [market] [buyers]"
 ---
 
 Run a ProfileMap price research.

@@ -1,6 +1,6 @@
 ---
-description: Ask synthetic buyers whether they would buy one product, and why.
-argument-hint: [product] [question] [market] [buyers]
+description: "Ask synthetic buyers whether they would buy one product, and why."
+argument-hint: "[product] [question] [market] [buyers]"
 ---
 
 Run a ProfileMap buyer research.

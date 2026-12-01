@@ -1,6 +1,6 @@
 ---
 name: profilemap-research
-description: Run ProfileMap synthetic buyer research from this agent: register a product, set the buyers, get a credit quote and start only after the person says yes, then read how buyers decided and why. Use when the person asks to research, test, compare or price a product with ProfileMap.
+description: "Run ProfileMap synthetic buyer research from this agent: register a product, set the buyers, get a credit quote and start only after the person says yes, then read how buyers decided and why. Use when the person asks to research, test, compare or price a product with ProfileMap."
 ---
 
 # ProfileMap research
