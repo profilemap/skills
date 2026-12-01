@@ -1,0 +1,15 @@
+{
+  "name": "profilemap",
+  "owner": {
+    "name": "ProfileMap",
+    "url": "https://profilemap.ai"
+  },
+  "description": "ProfileMap synthetic buyer research for AI agents: the connector, the research skill and slash commands.",
+  "plugins": [
+    {
+      "name": "profilemap",
+      "source": "./plugins/profilemap",
+      "description": "ProfileMap synthetic buyer research: tools and skill."
+    }
+  ]
+}

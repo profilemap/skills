@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "profilemap": {
+      "type": "http",
+      "url": "https://profilemap.ai/mcp"
+    }
+  }
+}

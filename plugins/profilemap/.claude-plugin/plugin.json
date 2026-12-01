@@ -1,0 +1,12 @@
+{
+  "name": "profilemap",
+  "version": "1.0.0",
+  "description": "ProfileMap synthetic buyer research from Claude Code.",
+  "author": {
+    "name": "ProfileMap",
+    "url": "https://profilemap.ai"
+  },
+  "homepage": "https://profilemap.ai",
+  "repository": "https://github.com/profilemap/skills",
+  "license": "MIT"
+}
