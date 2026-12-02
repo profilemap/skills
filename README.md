@@ -54,7 +54,7 @@ Credits are bought on the ProfileMap website. One buyer is one credit.
 
 ## You stay in control
 
-In ProfileMap, Settings → Agents lists every connected agent and what it did. You can limit an agent to some workspaces, block it from spending credits, set a daily credit limit, or disconnect it. A team's owners and admins can turn agents off for the whole team.
+In ProfileMap, the API page (its Agents tab) lists every connected agent and what it did. You can limit an agent to some workspaces, block it from spending credits, set a daily credit limit, or disconnect it. A team's owners and admins can turn agents off for the whole team.
 
 ## Privacy and terms
 
