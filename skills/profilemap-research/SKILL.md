@@ -5,7 +5,7 @@ description: "Run ProfileMap synthetic buyer research from this agent: register 
 
 # ProfileMap research
 
-Needs the ProfileMap connector (https://profilemap.ai/mcp).
+Needs the ProfileMap connector (https://api.profilemap.ai/mcp).
 
 ProfileMap runs synthetic buyer research for online sellers: register a product, pick a market and buyers, start a study, then read how the buyers decided and why.
 
